@@ -1,0 +1,4 @@
+a, b = input("Enter two numbers: ").split()
+a = int(a)
+b = int(b)
+print("Sum:", a + b)
