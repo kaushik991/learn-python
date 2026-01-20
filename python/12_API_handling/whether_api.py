@@ -3,7 +3,7 @@ import csv
 import os
 
 # Store API Key securely (Replace with your actual API key)
-API_KEY = "84918d2ca242b98fe86e0bd25a8e7b92"
+API_KEY = "YOUTUBE_API_KEY=your_new_key_here"
 
 # Base URL for OpenWeatherMap
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
